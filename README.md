@@ -66,12 +66,4 @@ Opcionalmente, use a extensão **Live Server** do VS Code para atualizar a pági
 4. Exclua todas as anotações: a mensagem de aviso deve aparecer.
 5. Tente adicionar com algum campo vazio: o aviso de preenchimento deve aparecer por alguns segundos.
 
-Para limpar os dados manualmente, abra o DevTools (F12), vá em **Application → Local Storage** e remova a chave `anotacoes`.
-
-## Estrutura do projeto
-
-```
-.
-├── index.html   # HTML, CSS e JavaScript em um único arquivo
-└── README.md
-```
+Para limpar os dados manualmente, abra o DevTools (F12), e execute o comando "localStorage.clear();".
