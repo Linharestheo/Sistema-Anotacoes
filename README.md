@@ -51,12 +51,6 @@ As anotações são guardadas como um array de objetos na chave `anotacoes`:
 ]
 ```
 
-## Como funciona
-
-- **`CarregarAnotacoes(lista)`**: limpa a área de cards, exibe o aviso se a lista estiver vazia e, caso contrário, cria um card para cada anotação, com o botão de exclusão.
-- **Botão Adicionar**: impede o envio padrão do formulário, valida os campos, cria o objeto da anotação, adiciona ao array, salva no `localStorage` e recarrega a lista.
-- **Botão Excluir**: filtra o array removendo o item com o `id` correspondente, salva o novo array e recarrega a lista.
-
 ## Como executar
 
 1. Baixe ou clone este repositório.
@@ -81,9 +75,3 @@ Para limpar os dados manualmente, abra o DevTools (F12), vá em **Application �
 ├── index.html   # HTML, CSS e JavaScript em um único arquivo
 └── README.md
 ```
-
-## Limitações e melhorias futuras
-
-- Os dados ficam apenas no navegador e no dispositivo em que foram criados, e o `localStorage` tem limite de armazenamento (em torno de 5 MB).
-- Ainda não é possível editar uma anotação já cadastrada.
-- Ideias para evoluir: edição de anotações, data e hora de criação e campo de busca.
