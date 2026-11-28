@@ -63,6 +63,5 @@ Opcionalmente, use a extensão **Live Server** do VS Code para atualizar a pági
 2. Atualize a página (F5) e feche e reabra o navegador: as anotações devem continuar lá.
 3. Exclua uma anotação, adicione outra e confira se a excluída **não** reaparece.
 4. Exclua todas as anotações: a mensagem de aviso deve aparecer.
-5. Tente adicionar com algum campo vazio: o aviso de preenchimento deve aparecer por alguns segundos.
 
 Para limpar os dados manualmente, abra o DevTools (F12), e execute o comando "localStorage.clear();".
