@@ -27,39 +27,3 @@ Aplicação web para **cadastrar, listar e excluir anotações pessoais**, desen
 | Manter os dados após atualizar ou reabrir o navegador | O array é lido com `JSON.parse(localStorage.getItem("anotacoes")) \|\| []` |
 | Mostrar uma mensagem quando não houver anotações | O elemento `#aviso` exibe: *"Aviso: nenhuma anotação para ser carregada!"* |
 
-## Funcionalidades
-
-- Cadastro de anotações com título e descrição; os campos são limpos após adicionar.
-- Validação: campos vazios não são salvos.
-- Listagem das anotações em cards.
-- Exclusão individual, atualizando o `localStorage` e a tela imediatamente.
-- Mensagem de aviso quando a lista está vazia.
-- Layout com tema escuro.
-
-## Estrutura dos dados
-
-As anotações são guardadas como um array de objetos na chave `anotacoes`:
-
-```json
-[
-  {
-    "id": 1732800000000,
-    "titulo": "Estudar Web I",
-    "descricao": "Revisar HTML5 e localStorage"
-  }
-]
-```
-
-## Como executar
-
-1. Baixe ou clone este repositório.
-2. Abra o arquivo `index.html` no navegador (duplo clique). Não é necessário servidor nem instalação de dependências.
-
-## Como testar
-
-1. Adicione duas anotações e confira se aparecem na tela.
-2. Atualize a página (F5) e feche e reabra o navegador: as anotações devem continuar lá.
-3. Exclua uma anotação, adicione outra e confira se a excluída **não** reaparece.
-4. Exclua todas as anotações: a mensagem de aviso deve aparecer.
-
-Para limpar os dados manualmente, abra o DevTools (F12), e execute o comando "localStorage.clear();".
