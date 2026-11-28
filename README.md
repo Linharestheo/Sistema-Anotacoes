@@ -55,8 +55,6 @@ As anotações são guardadas como um array de objetos na chave `anotacoes`:
 1. Baixe ou clone este repositório.
 2. Abra o arquivo `index.html` no navegador (duplo clique). Não é necessário servidor nem instalação de dependências.
 
-Opcionalmente, use a extensão **Live Server** do VS Code para atualizar a página automaticamente durante o desenvolvimento.
-
 ## Como testar
 
 1. Adicione duas anotações e confira se aparecem na tela.
