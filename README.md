@@ -30,12 +30,11 @@ Aplicação web para **cadastrar, listar e excluir anotações pessoais**, desen
 ## Funcionalidades
 
 - Cadastro de anotações com título e descrição; os campos são limpos após adicionar.
-- Validação: campos vazios (ou preenchidos só com espaços) não são salvos, e um aviso temporário é exibido por alguns segundos.
-- Listagem das anotações em cards, com o botão **Excluir** sempre alinhado ao final de cada card.
+- Validação: campos vazios não são salvos.
+- Listagem das anotações em cards.
 - Exclusão individual, atualizando o `localStorage` e a tela imediatamente.
 - Mensagem de aviso quando a lista está vazia.
-- Layout com tema escuro, cards que quebram de linha conforme o tamanho da tela e quebra automática de textos longos.
-- Os textos digitados são inseridos com `textContent`, o que evita a interpretação de HTML digitado pelo usuário.
+- Layout com tema escuro.
 
 ## Estrutura dos dados
 
